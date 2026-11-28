@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160e1b">
+<title>Happy Birthday, Mera Bacha 😘</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+:root{--bg:#140d19;--bg2:#211327;--pink:#f2a9cd;--pink2:#d875a9;--gold:#e5c29d;--white:#fff4f8;--muted:#c8afc2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 20% 0%,#6d31574d,transparent 50%),radial-gradient(ellipse at 90% 80%,#46325a55,transparent 45%),linear-gradient(180deg,#160e1b,#100b16)}
+#stars,#balloons,#fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));z-index:20;box-shadow:0 0 10px #f2a9cd}
+.star{position:absolute;width:2px;height:2px;background:#fff0fa;border-radius:50%;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.1;transform:scale(.4)}}
+.balloon{position:absolute;bottom:-100px;width:40px;height:55px;border-radius:50%;opacity:.42;animation:rise linear forwards}
+.balloon:after{content:"";position:absolute;left:50%;top:55px;height:48px;width:1px;background:#d8a0c4}
+@keyframes rise{to{transform:translateY(-120vh) rotate(14deg);opacity:0}}
+main{position:relative;z-index:1}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:60px 20px;position:relative}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);animation:up 1s both}
+h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(3.5rem,11vw,8rem);line-height:.95;margin:24px 0;color:#fff0f7;animation:reveal 1.2s both}
+h1 em{display:block;font-style:italic;color:var(--pink)}
+.subtitle{max-width:590px;color:var(--muted);font-weight:300;line-height:1.9;animation:up 1.3s both}
+.btn{border:1px solid #d59ab9;background:#ffffff0a;color:#ffe7f4;border-radius:50px;padding:13px 24px;margin-top:22px;letter-spacing:.08em;transition:.3s}
+.btn:hover{background:#b44e7b33;transform:translateY(-3px);box-shadow:0 10px 35px #c15d8c22}
+.scrollhint{font-size:.7rem;letter-spacing:.2em;color:#b88aa6;margin-top:45px}
+@keyframes reveal{from{opacity:0;transform:translateY(25px) scale(.96);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+section{max-width:970px;margin:auto;padding:82px 20px}
+.heading{text-align:center;font-family:'Cormorant Garamond',serif;font-size:clamp(2.5rem,6vw,4rem);font-weight:400;color:var(--pink);margin:0}
+.desc{text-align:center;color:var(--muted);line-height:1.8;max-width:620px;margin:12px auto 36px;font-weight:300}
+.panel{background:linear-gradient(135deg,#ffffff0d,#ffffff04);border:1px solid #f6bada20;border-radius:28px;padding:clamp(22px,5vw,45px);box-shadow:0 25px 70px #0003;backdrop-filter:blur(8px)}
+.eye-card{max-width:670px;margin:auto;padding:13px;background:linear-gradient(135deg,#ffffff16,#ffffff04);border:1px solid #f5c2df28;border-radius:28px;box-shadow:0 20px 70px #0006}
+.eye-card img{width:100%;display:block;max-height:490px;object-fit:cover;border-radius:18px;filter:saturate(.85);transition:.7s}
+.eye-card img:hover{transform:scale(1.012)}
+.caption{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:#d6adc7;padding:20px 10px 7px}
+.letter{font-family:'Cormorant Garamond',serif;font-size:clamp(1.15rem,3vw,1.4rem);line-height:1.9;color:#f5dce9}
+.letter p{margin:0 0 20px}.letter p:last-child{margin-bottom:0}
+.sign{text-align:center;color:var(--pink);font-style:italic;font-size:1.5rem}
+.cake{width:180px;height:175px;position:relative;margin:32px auto 20px;cursor:pointer;filter:drop-shadow(0 15px 22px #e2649a25)}
+.plate{position:absolute;bottom:0;width:195px;left:-8px;height:17px;border-radius:50%;background:linear-gradient(#fce9f3,#c18ca9)}
+.cakebase{position:absolute;bottom:17px;left:12px;width:156px;height:65px;border-radius:13px;background:linear-gradient(145deg,#bd668f,#8b365d);box-shadow:inset 0 -9px #662944}
+.caketop{position:absolute;bottom:78px;left:15px;width:150px;height:44px;border-radius:14px;background:linear-gradient(145deg,#ffe4f0,#e9a6c8)}
+.frost{position:absolute;bottom:111px;left:12px;width:156px;height:17px;border-radius:50%;background:#fff0f7}
+.drip{position:absolute;top:10px;width:14px;height:18px;border-radius:0 0 12px 12px;background:#fff0f7}.drip:nth-child(1){left:20px}.drip:nth-child(2){left:52px;height:23px}.drip:nth-child(3){left:91px}.drip:nth-child(4){left:125px;height:22px}
+.candle{position:absolute;bottom:122px;left:84px;width:12px;height:42px;background:repeating-linear-gradient(45deg,#fff 0 6px,#f2a3c7 6px 12px);border-radius:4px;z-index:3}
+.flame{position:absolute;top:-19px;left:2px;width:9px;height:15px;background:radial-gradient(ellipse at 50% 70%,#fffbc1,#ffb13d 60%,#ff5b57);border-radius:50% 50% 50% 10%;transform:rotate(45deg);animation:flick .5s infinite alternate;box-shadow:0 0 15px #ffa83d}
+@keyframes flick{to{transform:rotate(35deg) scale(.8)}}
+.gift{width:110px;height:100px;margin:30px auto 20px;position:relative;cursor:pointer;transition:.4s}
+.boxbody{position:absolute;bottom:0;width:110px;height:70px;background:linear-gradient(135deg,#c95e91,#813c70);border-radius:5px;box-shadow:0 14px 35px #0004}
+.ribbon{position:absolute;left:45px;bottom:0;width:20px;height:100px;background:#ffd6e8}
+.lid{position:absolute;top:20px;left:-7px;width:124px;height:24px;border-radius:5px;background:#e8a0c3;z-index:2;transition:transform .6s}
+.bow{position:absolute;top:0;left:43px;width:24px;height:24px;border:8px solid #ffd6e8;border-radius:50% 50% 0 50%;transform:rotate(20deg);z-index:3}
+.gift.open .lid{transform:translateY(-65px) rotate(-18deg)}
+.gift.open{animation:popgift .6s}@keyframes popgift{50%{transform:scale(1.1)}}
+.giftmessage{display:none;text-align:center;font-family:'Cormorant Garamond',serif;color:var(--pink);font-size:1.55rem;animation:up .7s}
+.giftmessage.show{display:block}
+.timeline{display:grid;gap:18px}
+.memory{display:flex;gap:18px;align-items:flex-start;padding:20px;border:1px solid #f6bada20;border-radius:20px;background:#ffffff06}
+.memory .symbol{font-size:1.5rem}.memory h3{font-family:'Cormorant Garamond',serif;color:var(--gold);font-weight:500;font-size:1.5rem;margin:0 0 5px}.memory p{color:var(--muted);line-height:1.7;margin:0;font-weight:300}
+.wishbutton{display:block;margin:25px auto 0}
+.wishtext{display:none;margin-top:20px;text-align:center;color:var(--pink);font-family:'Cormorant Garamond',serif;font-size:1.6rem;line-height:1.6}
+.wishtext.show{display:block;animation:up .5s}
+footer{text-align:center;color:#b48aa6;padding:55px 20px 80px;font-size:.85rem;letter-spacing:.05em}
+.heart{color:#ed7fb4;display:inline-block;animation:heartbeat 1.4s infinite}@keyframes heartbeat{50%{transform:scale(1.25)}}
+.spark{position:fixed;z-index:5;pointer-events:none;animation:spark .9s forwards}@keyframes spark{to{transform:translateY(-55px) scale(.2);opacity:0}}
+/* Intro curtain */
+#intro{position:fixed;inset:0;background:#130b17;z-index:30;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;transition:opacity .9s,visibility .9s}
+#intro.hide{opacity:0;visibility:hidden}
+.introinner{max-width:520px}
+.introinner .small{color:var(--gold);letter-spacing:.25em;text-transform:uppercase;font-size:.7rem}
+.introinner h2{font:italic 3.5rem 'Cormorant Garamond',serif;color:var(--pink);margin:18px 0}
+.introinner p{color:var(--muted);line-height:1.8;font-weight:300}
+@media(max-width:600px){section{padding:65px 18px}.eye-card{padding:9px}.eye-card img{max-height:380px}.memory{padding:17px}}
+</style>
+</head>
+<body>
+<div id="progress"></div><div id="stars"></div><div id="balloons"></div><div id="fx"></div>
+<div id="intro"><div class="introinner"><div class="small">A tiny surprise for someone special</div><h2>For you, my love ♡</h2><p>Some pages are made to be read. This one is made to make you smile.</p><button class="btn" onclick="enterPage()">Open your surprise ✨</button></div></div>
+<main>
+<header class="hero">
+<div class="kicker">A little universe made for you</div>
+<h1>Happy Birthday <em>Mera Bacha 😘</em></h1>
+<p class="subtitle">If I could wrap the whole sky in a gift, I'd give it to you. For now, here's a little corner of the internet filled with love, just for you.</p>
+<button class="btn" onclick="document.getElementById('eyes').scrollIntoView({behavior:'smooth'})">YOUR LITTLE SURPRISE ↓</button>
+<div class="scrollhint">SCROLL SLOWLY · THERE'S LOVE IN EVERY DETAIL</div>
+</header>
+<section id="eyes"><h2 class="heading">Those eyes… ✨</h2><p class="desc">One picture. A million feelings. I could get lost in these eyes and still never want to find my way out.</p><div class="eye-card"><img src="eye.jpg" alt="Her eyes — a favourite picture"><div class="caption">My favourite view, without a doubt. ♡</div></div></section>
+<section><h2 class="heading">A letter, just for you 💌</h2><p class="desc">Some feelings are too big for a simple birthday wish.</p><div class="panel letter">
+<p>Happy birthday, Mera Bacha. 😘❤️</p>
+<p>I wish I could be there with you right now, make you smile, hold your hand, and make this day feel as special as you are. But even from a distance, I hope you can feel just how much love I am sending your way.</p>
+<p>May your life be filled with happiness, peace, success, beautiful surprises, and dreams that come true one by one. You deserve a love that feels safe, days that feel magical, and a heart that never has to feel lonely.</p>
+<p>Thank you for being you, for your little moments, your smile, and for making ordinary days feel special. Today is your day, but honestly, every day feels a little more beautiful because you exist in mine.</p>
+<p>Happy Birthday once again, my bacha. Keep smiling for me, okay? I love you more than words can say. 🥹💕</p><p class="sign">— Always yours ♡</p></div></section>
+<section><h2 class="heading">Little things I wish for you 🌙</h2><p class="desc">A few wishes for your new chapter.</p><div class="timeline">
+<div class="memory"><div class="symbol">🌷</div><div><h3>Soft days</h3><p>May life be gentle with your heart, and may you find peace even on the difficult days.</p></div></div>
+<div class="memory"><div class="symbol">✨</div><div><h3>Big dreams</h3><p>May every dream you whisper to yourself slowly become a beautiful reality.</p></div></div>
+<div class="memory"><div class="symbol">🫶</div><div><h3>Endless love</h3><p>May you always be surrounded by kindness, laughter, and love that never makes you doubt yourself.</p></div></div>
+<div class="memory"><div class="symbol">🌙</div><div><h3>Reasons to smile</h3><p>And may I always be one of those reasons, even from miles away.</p></div></div>
+</div></section>
+<section><h2 class="heading">Make a wish 🎂</h2><p class="desc">Close your eyes for a second and make a wish. Then tap the candle.</p><div style="text-align:center"><div class="cake" onclick="blow()" title="Tap to blow out the candle"><div class="plate"></div><div class="cakebase"></div><div class="caketop"></div><div class="frost"><span class="drip"></span><span class="drip"></span><span class="drip"></span><span class="drip"></span></div><div class="candle"><div class="flame" id="flame"></div></div></div><button class="btn" onclick="blow()">Blow your candle ✨</button></div></section>
+<section><h2 class="heading">A gift for you 🎁</h2><p class="desc">There's one more little surprise waiting. Tap to open.</p><div class="gift" id="gift" onclick="openGift()"><div class="boxbody"></div><div class="ribbon"></div><div class="lid"></div><div class="bow"></div></div><div class="giftmessage" id="giftmessage">You are my favourite gift in this life. 💗<br><small style="font-size:1rem">And if I had to choose again, I'd still choose you.</small></div></section>
+<section><h2 class="heading">One last little wish 💖</h2><p class="desc">Tap the button and let the page send you a wish.</p><div class="panel" style="text-align:center"><button class="btn wishbutton" onclick="showWish()">Send me a birthday wish ♡</button><div class="wishtext" id="wishtext">May your smile never fade, your heart never feel forgotten, and your life always find its way to beautiful things. Happy Birthday, Mera Bacha. 😘💗</div></div></section>
+<footer>Made with endless <span class="heart">♥</span> · for my Mera Bacha<br><br>Happy Birthday 🥂</footer>
+</main>
+<script>
+const stars=document.getElementById('stars');for(let i=0;i<120;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.opacity=.2+Math.random()*.8;stars.appendChild(s)}
+function enterPage(){document.getElementById('intro').classList.add('hide');burst();setTimeout(balloon,250)}
+function balloon(){const b=document.createElement('i');b.className='balloon';const colors=['#d978a8','#9473bb','#d9a2c6','#8b739d','#f0b7d1'];b.style.background=colors[Math.floor(Math.random()*colors.length)];b.style.left=Math.random()*100+'vw';b.style.animationDuration=(8+Math.random()*7)+'s';b.style.transform='scale('+(0.65+Math.random()*.65)+')';document.getElementById('balloons').appendChild(b);setTimeout(()=>b.remove(),16000)}
+setInterval(balloon,1100);for(let i=0;i<7;i++)setTimeout(balloon,i*350);
+function burst(){for(let i=0;i<35;i++){let x=document.createElement('span');x.className='spark';x.textContent=['✨','💗','🌸','🎉','♡'][Math.floor(Math.random()*5)];x.style.left=(35+Math.random()*30)+'vw';x.style.top=(35+Math.random()*35)+'vh';x.style.fontSize=(14+Math.random()*24)+'px';document.body.appendChild(x);setTimeout(()=>x.remove(),1000)}}
+function blow(){const f=document.getElementById('flame');if(f)f.style.display='none';burst()}
+function openGift(){document.getElementById('gift').classList.add('open');document.getElementById('giftmessage').classList.add('show');burst()}
+function showWish(){document.getElementById('wishtext').classList.add('show');burst()}
+window.addEventListener('scroll',()=>{let h=document.documentElement;let max=h.scrollHeight-h.clientHeight;document.getElementById('progress').style.width=(max>0?h.scrollTop/max*100:0)+'%'})
+document.addEventListener('click',e=>{if(e.target.closest('button')||e.target.closest('.cake')||e.target.closest('.gift'))return;let s=document.createElement('span');s.className='spark';s.textContent='♡';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.color='#f4a8cd';document.body.appendChild(s);setTimeout(()=>s.remove(),900)});
+</script>
+</body></html>
